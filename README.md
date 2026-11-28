@@ -6,6 +6,8 @@ The module does not change any core Magento behaviour. It registers two widget t
 
 Product page: [kishansavaliya.com/magento-2-product-slider.html](https://kishansavaliya.com/magento-2-product-slider.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Two widget types: "Panth Product Slider (Advanced)" with inline parameters and "Panth Product Slider (By Identifier)" for sliders stored in the admin grid.
