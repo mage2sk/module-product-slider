@@ -45,14 +45,14 @@ class SliderFormDataProvider extends AbstractDataProvider
         foreach ($items as $slider) {
             $sliderData = $slider->getData();
             $sliderData['store_ids'] = $this->splitStoreIds($sliderData['store_ids'] ?? '0');
-            $this->loadedData[$slider->getSliderId()] = $sliderData;
+            $this->loadedData[$slider->getSliderId() ?? ''] = $sliderData;
         }
 
         $data = $this->dataPersistor->get('panth_productslider_slider');
         if (!empty($data)) {
             $slider = $this->collection->getNewEmptyItem();
             $slider->setData($data);
-            $this->loadedData[$slider->getSliderId()] = $slider->getData();
+            $this->loadedData[$slider->getSliderId() ?? ''] = $slider->getData();
             $this->dataPersistor->clear('panth_productslider_slider');
         }
 
