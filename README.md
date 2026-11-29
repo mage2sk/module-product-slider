@@ -229,6 +229,10 @@ The table `panth_product_slider` and the `product_slider/*` rows in `core_config
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-product-slider/issues](https://github.com/mage2sk/module-product-slider/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 [USER_GUIDE.md](USER_GUIDE.md) covers installation, verifying the module, global configuration, creating a slider in the admin, embedding by identifier, the two widget types, product selection options, layout and styling, autoplay and troubleshooting.
