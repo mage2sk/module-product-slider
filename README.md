@@ -225,7 +225,7 @@ The table `panth_product_slider` and the `product_slider/*` rows in `core_config
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-product-slider.html](https://kishansavaliya.com/magento-2-product-slider.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-product-slider/issues](https://github.com/mage2sk/module-product-slider/issues)
 
